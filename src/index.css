@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+
+.max-screen {
+  @apply max-w-7xl mx-auto;
+}
